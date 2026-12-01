@@ -167,7 +167,18 @@ nav button[aria-current="page"] svg{color:var(--bleu)}
 .err{color:var(--alerte);font-size:.92rem;min-height:1.2em}
 
 /* ---- fiche pièce ---- */
-.scrim{position:fixed;inset:0;background:rgba(10,15,20,.5);z-index:20}
+.scrim{position:fixed;inset:0;background:rgba(10,15,20,.5);z-index:20;touch-action:none}
+html.sheet-open,html.sheet-open body{overflow:hidden;overscroll-behavior:none}
+.sheet{overscroll-behavior:contain}
+.src-pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.src{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:var(--etiq2);border:2px solid transparent;border-radius:6px;padding:10px 12px}
+.src input{position:absolute;opacity:0;pointer-events:none}
+.src-t{font-weight:700;font-size:.92rem}.src-t em{display:block;font-style:normal;font-weight:500;color:var(--gris);font-size:.8rem}
+.src.on{border-color:var(--bleu);background:color-mix(in srgb,var(--bleu) 10%,var(--etiq2))}
+.src.on::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--bleu);font-weight:800}
+.src.off{opacity:.5}
+.hint.warn{color:var(--alerte);margin:0}
+.meta .other{font-weight:700;color:var(--gris)}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:21;background:var(--etiq);border-top:6px solid var(--cat,var(--bleu));border-radius:10px 10px 0 0;max-height:92%;overflow-y:auto;padding-top:8px;padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 .sheet .wrap{max-width:620px}
 .grab{width:40px;height:4px;border-radius:2px;background:var(--trait);margin:4px auto 10px}
