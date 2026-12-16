@@ -198,6 +198,14 @@ html.sheet-open,html.sheet-open body{overflow:hidden;overscroll-behavior:none}
 .search-row input{flex:1}
 .scan-btn{flex:none;width:52px;border:2px solid var(--encre);border-radius:6px;background:var(--encre);color:var(--etiq);display:grid;place-items:center}
 .scan-btn svg{width:26px;height:26px}
+.search-row .mic-btn{background:var(--etiq);color:var(--encre)}
+.vx-dit{font-size:1.05rem;font-style:italic;margin:2px 0 10px;padding:10px 12px;background:var(--etiq2);border-radius:6px}
+.vx-list{display:flex;flex-direction:column;gap:6px;max-height:38vh;overflow:auto;overscroll-behavior:contain}
+.vx-c{position:relative;display:flex;flex-direction:column;gap:2px;padding:9px 12px;border:2px solid var(--trait);border-radius:6px;background:var(--etiq)}
+.vx-c input{position:absolute;opacity:0;pointer-events:none}
+.vx-c.on{border-color:var(--bleu);background:color-mix(in srgb,var(--bleu) 10%,var(--etiq))}
+.vx-c.on::after{content:"✓";position:absolute;top:8px;right:10px;color:var(--bleu);font-weight:800}
+.vn{font-weight:700;color:var(--encre)}.vm,.vq{font-size:.82rem;color:var(--gris)}.vq b{color:var(--encre)}
 .codes-box{background:var(--etiq2);border-radius:6px;padding:12px;margin:0 0 14px;display:flex;flex-direction:column;gap:10px}
 .codes-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .codes-head span{display:flex;gap:6px}
